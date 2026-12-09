@@ -1,5 +1,9 @@
 # 粒子圣诞树：微信分享说明
 
+## 在线体验
+
+[打开粒子圣诞树](https://song134.github.io/particle-christmas-tree/)
+
 ## 先了解两种文件
 
 - `index.html` 是浏览器版粒子圣诞树，上传到静态网站托管后，好友点链接即可打开。
